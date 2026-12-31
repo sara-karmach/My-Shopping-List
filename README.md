@@ -106,3 +106,7 @@ Front-End Development | React & JavaScript
 ---
 
 *Built with React and a passion for creating simple, useful, and interactive web experiences.*
+
+## Screenshots
+
+![Shopping list](screenshots/home.png)
