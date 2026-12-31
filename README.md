@@ -1,74 +1,108 @@
-# 🛒 Ma Liste de Courses
+# 🛒 My Shopping List
 
-## 📌 Présentation
+### A simple and intuitive way to organize your everyday shopping.
 
-**Ma Liste de Courses** est une application web développée avec React. Elle permet de créer et de gérer facilement une liste de courses quotidienne grâce à une interface moderne, simple et intuitive.
+## 📌 Overview
 
-L'application offre une manière pratique d'organiser les articles à acheter, de les ajouter et de les supprimer selon les besoins.
+**My Shopping List** is a lightweight and interactive web application developed with React, designed to make everyday shopping organization easier and more efficient.
 
-## ✨ Fonctionnalités
+The application allows users to create and manage a shopping list dynamically through a clean and user-friendly interface. Users can quickly add new items, remove existing ones, and keep track of the total number of items in their list.
 
-- Ajouter un nouvel article à la liste.
-- Supprimer un article de la liste.
-- Ajouter un article en cliquant sur le bouton ou en appuyant sur la touche Entrée.
-- Afficher automatiquement le nombre total d'articles.
-- Afficher un message lorsque la liste est vide.
-- Empêcher l'ajout d'articles vides.
-- Mettre à jour la liste automatiquement après chaque modification.
+Built with React, this project focuses on component-based development, state management, and interactive user experiences.
 
-## 🛠️ Technologies utilisées
+## ✨ Key Features
 
-- **React.js** : création de l'interface utilisateur.
-- **JavaScript (ES6+)** : gestion des fonctionnalités et des événements.
-- **CSS3** : mise en forme et design de l'application.
-- **React Hooks (useState)** : gestion des états de l'application.
-- **HTML5** : structure de la page.
+- **Add Items:** Quickly add new products to the shopping list.
+- **Remove Items:** Delete individual items whenever needed.
+- **Keyboard Interaction:** Add items using the Enter key or the action button.
+- **Dynamic Item Counter:** Automatically displays the total number of items.
+- **Empty State Handling:** Displays a dedicated message when the shopping list is empty.
+- **Input Validation:** Prevents empty entries from being added.
+- **Real-Time Updates:** Automatically refreshes the interface after every modification.
+- **Simple User Interface:** Provides a clean and intuitive shopping management experience.
 
-## ⚙️ Fonctionnement
+## 🛠️ Technology Stack
 
-L'application utilise le Hook `useState` de React pour gérer deux états principaux :
+| Technology | Purpose |
+|---|---|
+| React.js | Building the interactive user interface. |
+| JavaScript (ES6+) | Implementing application logic and user interactions. |
+| CSS3 | Styling and designing the interface. |
+| React Hooks (`useState`) | Managing application state. |
+| HTML5 | Structuring the web application. |
 
-- `article` : stocke le texte saisi dans le champ de saisie.
-- `courses` : contient la liste des articles ajoutés.
+## ⚙️ How It Works
 
-Les fonctions principales sont :
+The application uses React's `useState` Hook to manage two main state variables:
 
-- `ajouterArticle()` : ajoute un nouvel article à la liste après vérification.
-- `supprimerArticle(index)` : supprime un article selon sa position dans la liste.
-- `gererClavier(e)` : permet d'ajouter un article en appuyant sur la touche Entrée.
+- **`article`**: Stores the current text entered in the input field.
+- **`courses`**: Maintains the collection of shopping items added by the user.
 
-Le nombre d'articles est actualisé automatiquement à chaque ajout ou suppression.
+### Main Functions
 
-## 🚀 Installation et lancement
+- **`ajouterArticle()`**: Validates the input and adds a new item to the shopping list.
+- **`supprimerArticle(index)`**: Removes a specific item based on its position in the list.
+- **`gererClavier(e)`**: Handles keyboard interactions and allows users to add items by pressing Enter.
 
-1. Cloner le dépôt GitHub :
+The interface automatically reflects every state change, ensuring that the shopping list and item counter remain synchronized.
 
-   ```bash
-   git clone URL_DU_DEPOT
-   ```
+## 🚀 Getting Started
 
-2. Accéder au dossier du projet :
+Follow these steps to run the project locally.
 
-   ```bash
-   cd nom-du-projet
-   ```
+### Prerequisites
 
-3. Installer les dépendances :
+- Node.js
+- npm
 
-   ```bash
-   npm install
-   ```
+### Installation
 
-4. Lancer l'application :
+**1. Clone the repository**
 
-   ```bash
-   npm run dev
-   ```
+```bash
+git clone URL_DU_DEPOT
+```
 
-## 🎯 Objectif du projet
+**2. Navigate to the project directory**
 
-Ce projet a été réalisé dans le but de pratiquer React et de mieux comprendre la gestion des états avec `useState`, les événements, les fonctions et la manipulation dynamique des listes.
+```bash
+cd nom-du-projet
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to access the application.
+
+## 🎯 Project Objectives
+
+This project was developed to strengthen practical knowledge of React and explore the fundamentals of interactive front-end development.
+
+It provides hands-on experience with:
+
+- React Hooks and state management.
+- Functional components.
+- JavaScript functions and event handling.
+- Controlled input fields.
+- Dynamic list rendering.
+- User input validation.
+- Interactive user interface updates.
+
+## 👩‍💻 Author
+
+**Sara Karmach**
+
+Front-End Development | React & JavaScript
 
 ---
 
-**Développé avec ❤️ en utilisant React.js**
+*Built with React and a passion for creating simple, useful, and interactive web experiences.*
