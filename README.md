@@ -46,6 +46,12 @@ The application uses React's `useState` Hook to manage two main state variables:
 
 The interface automatically reflects every state change, ensuring that the shopping list and item counter remain synchronized.
 
+## Screenshots
+
+![Shopping list](screenshots/home.png)
+
+
+
 ## 🚀 Getting Started
 
 Follow these steps to run the project locally.
@@ -107,6 +113,3 @@ Front-End Development | React & JavaScript
 
 *Built with React and a passion for creating simple, useful, and interactive web experiences.*
 
-## Screenshots
-
-![Shopping list](screenshots/home.png)
